@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
-  return {
+  return {base: '/All-tools-app/',
     plugins: [
       react(),
       tailwindcss(),
@@ -25,8 +25,8 @@ export default defineConfig(() => {
           background_color: '#0b1120',
           display: 'standalone',
           orientation: 'portrait-primary',
-          start_url: '/',
-          scope: '/',
+          start_url: '/All-tools-app/',
+          scope: '/All-tools-app/',
           categories: ['utilities', 'productivity', 'tools'],
           icons: [
             {
