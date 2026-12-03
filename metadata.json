@@ -1,0 +1,6 @@
+{
+  "name": "ALL TOOLS",
+  "description": "Fast, offline-first all-in-one utility app featuring Calculator, Unit Converter, Notes, QR Scanner & Generator, PDF Tools, Timers, and Network utilities.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
